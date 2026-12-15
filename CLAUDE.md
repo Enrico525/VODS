@@ -10,7 +10,6 @@ editor/models/       modelos (MediaPipe etc.)
 editor/assets/sfx/   efeitos sonoros (+ CREDITS.md)
 editor/assets/musica/ trilhas
 editor/assets/fontes/ fontes para legendas/textos
-estudio-hyperframes/ estúdio HyperFrames (composições HTML), separado deste pipeline
 ```
 
 ## Regras
