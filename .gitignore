@@ -1,0 +1,27 @@
+# Ambientes e dependências (recriáveis)
+editor/.venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Binários de terceiros (baixar à parte)
+ffmpeg-9.1/
+estudio-hyperframes/bin/
+editor/models/*.task
+
+# Mídia: brutos, intermediários e exports ficam só no PC
+brutos/*
+exports/*
+projetos/*
+!brutos/.gitkeep
+!exports/.gitkeep
+!projetos/.gitkeep
+*.mp4
+*.mov
+*.mkv
+*.wav
+
+# Caches do HyperFrames
+.hyperframes/
+.thumbnails/
+renders/

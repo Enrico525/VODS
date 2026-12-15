@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "kinocut": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--from",
+        "kinocut==2.4.0",
+        "kino",
+        "--mcp"
+      ],
+      "env": {}
+    }
+  }
+}

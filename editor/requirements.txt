@@ -1,0 +1,12 @@
+mediapipe==1.4.0
+numpy==2.5.5
+opencv-python==5.1.0.95
+OpenTimelineIO==0.18.1
+otio-cmx3600-adapter==1.0.0
+otio-fcpx-xml-adapter==1.0.0
+requests==2.34.2
+otio-fcp-adapter==1.0.0
+pillow==13.0.0
+earshot @ git+https://github.com/Leonxlnx/earshot
+gradio==6.33.1
+faster-whisper==1.2.1
