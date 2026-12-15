@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "editor",
+      "runtimeExecutable": "C:/Users/Enrico/Documentos/Videos/editor/.venv/Scripts/python.exe",
+      "runtimeArgs": ["-c", "import sys,os;os.chdir(r'C:/Users/Enrico/Documentos/Videos/editor');sys.path.insert(0,'.');import app;app.app.launch(server_port=int(os.environ.get('PORT',7860)),allowed_paths=[app.auto.ROOT],theme=app.THEME,css=app.CSS,js=app.FORCA_ESCURO)"],
+      "port": 7860
+    }
+  ]
+}
